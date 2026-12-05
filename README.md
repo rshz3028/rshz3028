@@ -38,7 +38,6 @@ Turns licence-checked archival film (NASA, Prelinger) into narrated YouTube Shor
 | Project | What it is | Stack |
 |---|---|---|
 | [**IMU-Visualizer**](https://github.com/rshz3028/IMU-Visualizer) | Real-time 3D tool that runs five orientation filters (complementary, Mahony, Madgwick, MEKF…) side by side on live dual-IMU serial data and logs them for comparison. Part of my MSc R&D project on dual-IMU sensor fusion (graded 20/20). | C++20, OpenGL, SDL3, Dear ImGui |
-| [**Computer Vision lab work**](https://github.com/rshz3028/Computer_Vision_ESIGELEC_AES_2026) | Real-time webcam programs: colour tracking, an invisibility cloak, a motion alarm, a gesture-controlled cursor and air piano, and YOLOv8 detection. | C++, OpenCV, Python, MediaPipe, YOLOv8 |
 | [**Search-Algorithms-in-SDL**](https://github.com/rshz3028/Search-Algorithms-in-SDL) | BFS pathfinding visualised in real time, with a hand-written queue and hash table. | C, SDL2 |
 
 ### Other work (not public)
@@ -47,7 +46,7 @@ Turns licence-checked archival film (NASA, Prelinger) into narrated YouTube Shor
 - **Autonomous navigation & perception**: ROS2 on a DJI RoboMaster EP, with OpenCV and YOLOv8
 - **24 V solar MPPT charger with BMS**: SEPIC converter designed in KiCad and simulated in Simulink
 - **OBD-II reader prototype** (Innspark): circuit design, embedded C firmware, CAN bus
-- **Smaller projects**: LTE signal-strength heatmap (Python, Folium), procedural Pygame exploration game, Flask + PostgreSQL web scraper (Playwright)
+- **Smaller projects**: LTE signal-strength heatmap (Python, Folium), procedural Pygame exploration game, real-time computer vision (OpenCV, MediaPipe, YOLOv8), Flask + PostgreSQL web scraper (Playwright)
 
 ## Toolbox
 
