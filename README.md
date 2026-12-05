@@ -1,8 +1,4 @@
-# Hi, I'm Rishikesh Sudheer
-
-Engineer who builds **agentic AI workflows and automation software**, with a background in embedded systems: **MSc Automotive Embedded Systems at ESIGELEC** (Rouen, France), BTech in Electrical & Computer Engineering from Amrita Vishwa Vidyapeetham.
-
-I like turning repetitive, multi-step work into pipelines that run on their own: LLM agents with tools, guardrails and a human in the loop where it matters, plus the firmware and sensor-fusion side when the problem touches hardware.
+# Hey, I'm Rishikesh Sudheer
 
 📍 Paris region, France · 💼 [LinkedIn](https://www.linkedin.com/in/rishikesh-sudheer-31977522a)
 
