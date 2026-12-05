@@ -17,7 +17,7 @@ Fork of an open-source Claude Code framework that I extended into an autonomous 
 - **Browser & portal automation:** scripted logins with OS-keyring credentials, injected form-filling for ATS portals (Workday, SmartRecruiters, JobTeaser and more), emailed verification codes read over IMAP
 - **Data pipeline:** 56 job boards and employer ATS sources feeding a SQLite database, with deduplication, keyword search per market, and a ranking stage tuned by which applications actually got interviews
 - **Safety & cost:** every posting is treated as untrusted input and passes a prompt-injection guard; hard rules (excluded employers, never-claim facts) are enforced in code; token-usage telemetry keeps each run cheap
-- **Results:** 25,000+ postings processed, 750+ tailored applications submitted, interviews and an internship offer
+- **Results:** 25,000+ postings processed, 1,000+ tailored applications submitted, 4 interviews and an internship offer
 
 `Claude Code` `LLM agents` `MCP` `Python` `Browser automation` `IMAP` `SQLite` `Node.js` `DOCX/PDF generation`
 
